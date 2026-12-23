@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090912">
+
+    <title>TIKDROP — TikTok Video Studio</title>
+    <meta name="description" content="TIKDROP — стильная платформа для сохранения видео.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Фоновая анимация -->
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid-bg"></div>
+    </div>
+
+    <!-- Шапка -->
+    <header class="header">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TIK<span class="logo-gradient">DROP</span></span>
+        </a>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </header>
+
+    <!-- Основная часть -->
+    <main class="main">
+
+        <section class="hero">
+
+            <div class="hero-badge">
+                <span>✦</span>
+                NEXT GENERATION VIDEO STUDIO
+            </div>
+
+            <h1>
+                Твои видео.<br>
+                <span>Твои правила.</span>
+            </h1>
+
+            <p class="hero-description">
+                Вставь ссылку на TikTok и работай
+                с доступным оригинальным видео
+                в несколько простых действий.
+            </p>
+
+        </section>
+
+        <!-- Карточка загрузки -->
+        <section class="download-card">
+
+            <div class="card-top">
+
+                <div>
+                    <span class="small-label">VIDEO DOWNLOADER</span>
+                    <h2>Скачать видео</h2>
+                </div>
+
+                <div class="card-icon">↗</div>
+
+            </div>
+
+            <div class="input-container">
+
+                <span class="link-icon">🔗</span>
+
+                <input
+                    type="url"
+                    id="videoUrl"
+                    placeholder="Вставь ссылку на TikTok..."
+                    autocomplete="off"
+                >
+
+                <button id="pasteButton" class="paste-button">
+                    ВСТАВИТЬ
+                </button>
+
+            </div>
+
+            <button id="downloadButton" class="download-button">
+
+                <span>ПРОВЕРИТЬ ВИДЕО</span>
+
+                <span class="button-arrow">→</span>
+
+            </button>
+
+            <div id="message" class="message"></div>
+
+            <div class="card-footer">
+
+                <span>✦ Без регистрации</span>
+                <span>✦ Просто</span>
+                <span>✦ Удобно</span>
+
+            </div>
+
+        </section>
+
+        <!-- Преимущества -->
+        <section class="features">
+
+            <div class="feature">
+
+                <div class="feature-icon">◈</div>
+
+                <h3>Простота</h3>
+
+                <p>
+                    Минималистичный интерфейс
+                    без лишних действий.
+                </p>
+
+            </div>
+
+            <div class="feature">
+
+                <div class="feature-icon">✧</div>
+
+                <h3>Качество</h3>
+
+                <p>
+                    Сохранение доступного
+                    оригинального файла.
+                </p>
+
+            </div>
+
+            <div class="feature">
+
+                <div class="feature-icon">⚡</div>
+
+                <h3>Скорость</h3>
+
+                <p>
+                    Быстрая проверка
+                    ссылок на видео.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            TIKTOK
+        </div>
+
+        <p>
+            © 2026 TIKDROP. ALL RIGHTS RESERVED.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <span class="footer-caption">
+            MADE FOR VIDEO LOVERS
+        </span>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
